@@ -53,7 +53,7 @@ Syntax explicitly not supported:
 
 Syntax not yet supported:
 * [CONSTRUCT](http://www.w3.org/TR/sparql11-query/#construct), [ASK](http://www.w3.org/TR/sparql11-query/#ask), and [DESCRIBE](http://www.w3.org/TR/sparql11-query/#describe) query forms
-* [OPTIONAL](http://www.w3.org/TR/sparql11-query/#optionals), [UNION](http://www.w3.org/TR/sparql11-query/#alternatives) patterns, [group graph patterns](http://www.w3.org/TR/sparql11-query/#GroupPatterns)
+* [OPTIONAL](http://www.w3.org/TR/sparql11-query/#optionals) and [UNION](http://www.w3.org/TR/sparql11-query/#alternatives) patterns, [group graph patterns](http://www.w3.org/TR/sparql11-query/#GroupPatterns)
 * [RDF Dataset syntax](http://www.w3.org/TR/sparql11-query/#rdfDataset), i.e. the FROM, FROM NAMED, and GRAPH keywords
 * [LIMIT](http://www.w3.org/TR/sparql11-query/#modResultLimit) and [OFFSET](http://www.w3.org/TR/sparql11-query/#modOffset) clauses
 * [REDUCED](http://www.w3.org/TR/sparql11-query/#modDuplicates) modifier
